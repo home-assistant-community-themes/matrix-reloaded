@@ -94,3 +94,15 @@ wget https://raw.githubusercontent.com/mrand/matrix_reloaded/master/themes/matri
 
 Go to https://raw.githubusercontent.com/mrand/matrix_reloaded/master/themes/matrix_reloaded.yaml and copy and paste it to a file in your themes directory
 
+## Development
+
+With Docker and Compose installed, run these from this repository:
+
+```bash
+docker compose up               # Home Assistant with this theme, at http://localhost:8123
+docker compose run --rm lint    # the pull request check
+```
+
+Sign in with `dev` / `dev`. Saving `themes/matrix_reloaded.yaml` updates the open page. The "Theme check" dashboard shows the common cards and controls.
+
+Editors that support [dev containers](https://containers.dev/supporting) can open this repository in the same container.
