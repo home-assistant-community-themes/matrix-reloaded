@@ -1,6 +1,6 @@
 # Matrix Reloaded Theme
 
-[![Build Status](https://github.com/home-assistant-community-themes/template/workflows/.github/workflows/workflow.yml/badge.svg)](https://github.com/home-assistant-community-themes/template/actions)
+[![Lint](https://github.com/home-assistant-community-themes/matrix-reloaded/actions/workflows/lint.yml/badge.svg?branch=main)](https://github.com/home-assistant-community-themes/matrix-reloaded/actions/workflows/lint.yml)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/custom-components/hacs)
 
 
